@@ -91,3 +91,55 @@ BUG-001	No visible Remove button	Low	Low	Open
 BUG-002	Incorrect colour option	Medium	Medium	Open
 
 Note: Both issues require further investigation and retesting after the developer implements a fix.
+
+BUG-003: Accepted Card Types Not Disclosed During Checkout
+
+Bug ID: BUG-003
+Title: Accepted card types are not disclosed before payment entry
+Feature: Checkout – Payment
+Environment: iPhone 13 Pro Max / Safari
+Severity: Medium (Provisional)
+Priority: Medium (Provisional)
+Status: Open – Pending Investigation
+
+Preconditions
+
+* Customer has added a product to the cart.
+* Customer has proceeded to checkout.
+* Customer has reached the Payment section.
+
+Steps to Reproduce
+
+1. Add a product to the shopping cart.
+2. Proceed to checkout.
+3. Continue to the Payment section.
+4. Observe the available payment options.
+5. Check whether accepted card types are disclosed.
+6. Enter Visa card details using test data.
+
+Expected Result
+
+The checkout should clearly identify the accepted card types before customers enter their payment details.
+
+Actual Result
+
+* Only the Credit Card payment section was displayed.
+* No Visa, Mastercard or other accepted-card logos were displayed.
+* After entering Visa details, the website displayed:
+
+“This store doesn’t accept Visa. Use a different card to pay.”
+
+Impact
+
+Customers may enter their card details before discovering that their card type is unsupported, potentially causing confusion and frustration.
+
+Evidence
+
+* Screenshot of the Payment section showing no accepted-card information.
+* Screenshot of the Visa rejection message, if available.
+
+QA Notes
+
+This is a potential payment usability issue. Further investigation is required to establish which card types the store supports and whether the disclosure behaviour is intentional.
+
+No actual payment was submitted.

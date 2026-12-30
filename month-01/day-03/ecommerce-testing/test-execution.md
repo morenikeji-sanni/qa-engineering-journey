@@ -63,3 +63,43 @@ Two issues were identified and documented for further investigation.
 Further testing is required to evaluate additional e-commerce functionalities and verify the reported issues after fixes are implemented.
 
 Overall Status: Testing in progress.
+
+Additional Test Execution – Account and Checkout
+
+Execution Date: 30 December 2026
+Device: iPhone 13 Pro Max
+Browser: Safari
+Testing Type: Manual Functional and Exploratory Testing
+
+Execution Results
+
+Test Case ID	Test Scenario	Actual Result	Status
+TC-009	Create customer account	Account created successfully	Pass
+TC-010	Customer login	Login successful	Pass
+TC-011	Customer logout	Logged out successfully; login options displayed	Pass
+TC-012	Invalid checkout email	Invalid email rejected	Pass
+TC-013	Valid checkout email	Valid email accepted	Pass
+TC-014	Sign in during checkout	Redirected to login and returned to checkout	Pass
+TC-015	Explore as guest	Returned to checkout without signing in	Pass
+TC-016	Guest checkout email	Valid email accepted	Pass
+TC-017	Access delivery section	Delivery section accessible	Pass
+TC-018	Leave optional delivery fields empty	Empty postal code and phone fields accepted	Pass
+TC-019	Proceed to payment	Checkout allowed progression to payment	Pass
+TC-020	Invalid card details	Validation messages displayed	Pass
+TC-021	Unsupported Visa card	Visa rejection message displayed	Pass
+
+Additional Observations
+
+1. Password visibility toggle was not displayed during account creation.
+2. Delivery fields did not visibly indicate required fields with asterisks.
+3. The delivery form accepted the entered address, city and state. Actual address validity was not verified.
+4. Only the Credit Card payment section was displayed.
+5. No accepted card logos or card-type information were displayed.
+6. Visa was rejected with the message: “This store doesn’t accept Visa. Use a different card to pay.”
+
+Execution Notes
+
+* Guest checkout was successfully explored through the Contact, Delivery and Payment sections.
+* No actual payment was submitted.
+* Payment testing was limited to validation behaviour.
+* The absence of card-type information is recorded for further investigation as a usability concern.

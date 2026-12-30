@@ -98,3 +98,58 @@ Overall Test Status: Testing in Progress.
 * Test Summary Report
 
 Prepared by: Manual QA Tester
+
+Additional Test Summary – Account and Checkout Testing
+
+Execution Date: 30 December 2026
+
+Additional Testing Results
+
+Metric	Result
+Additional test cases executed	13
+Passed	13
+Failed	0
+Blocked	0
+
+Features Tested
+
+* Customer account creation
+* Customer login and logout
+* Checkout email validation
+* Sign-in during checkout
+* Guest checkout
+* Delivery information entry
+* Optional delivery fields
+* Navigation to payment
+* Credit card input validation
+
+Key Findings
+
+1. Guest checkout was accessible without creating an account.
+2. Valid email addresses were accepted, while an invalid email format was rejected.
+3. Optional postal code and phone fields could be left empty.
+4. Invalid card details triggered validation messages.
+5. Accepted card types were not disclosed before payment entry.
+6. Visa was rejected with a message indicating that the store does not accept it.
+
+Outstanding Items
+
+* Investigate accepted payment card types and their disclosure.
+* Verify password visibility requirements.
+* Conduct cross-browser and cross-device testing.
+* Test additional checkout scenarios where safe.
+* Payment completion was not tested.
+
+Overall Project Status
+
+The initial eight-test execution and the additional thirteen-test execution are documented separately.
+
+Across both rounds:
+
+* Total test cases executed: 21
+* Passed: 20
+* Failed: 1
+
+The original failure remains TC-008, concerning the Black Heels colour option.
+
+Conclusion: Testing has expanded to include account management and guest checkout. Further testing is required before declaring the storefront fully tested.

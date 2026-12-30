@@ -10,7 +10,7 @@ The testing focuses on identifying functional defects, validating user interacti
 
 * Website: https://sauce-demo.myshopify.com
 * Application Type: E-commerce Web Application
-* Device: iPhone
+* Device: iPhone 13 Pro Max
 * Browser: Safari
 * Testing Approach: Manual, Functional and Exploratory Testing
 
@@ -25,13 +25,16 @@ The testing focuses on identifying functional defects, validating user interacti
 
 4. Scope of Testing
 
-* Login and Authentication
-* User Registration
+* Customer Login and Authentication
+* User Registration and Logout
 * Product Catalogue
 * Search Functionality
 * Wishlist
 * Shopping Cart
-* Checkout
+* Registered Customer Checkout
+* Guest Checkout
+* Contact and Delivery Information
+* Payment Validation
 * Mobile Usability
 
 5. Testing Deliverables
@@ -52,7 +55,7 @@ The testing focuses on identifying functional defects, validating user interacti
 
 7. Project Status
 
-Testing in progress.
+Testing in progress. Initial product browsing, search, shopping cart, account management and checkout scenarios have been executed. Further testing, including cross-browser compatibility and additional feature coverage, remains outstanding.
 
 8. Author
 

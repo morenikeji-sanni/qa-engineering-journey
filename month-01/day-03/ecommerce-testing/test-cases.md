@@ -104,3 +104,29 @@ Test Case 8: Verify Product Colour Selection
 * Expected Result: The available colour should match the Black Heels product description and image.
 * Actual Result: Only Red was available, and the cart displayed Black Heels - S / Red.
 * Status: Fail
+
+Additional Test Cases – Account and Checkout
+
+Test Case ID	Test Scenario	Expected Result	Actual Result	Status
+TC-009	Create a new customer account	Account should be created successfully with valid details	Account was created successfully	Pass
+TC-010	Log in with valid credentials	Customer should log in successfully	Login was successful	Pass
+TC-011	Log out of customer account	Customer should be logged out and account details should no longer be displayed	Logout was successful; Login/Create Account options appeared	Pass
+TC-012	Enter an invalid email during checkout	Invalid email should be rejected	Email format test@ was rejected	Pass
+TC-013	Enter a valid email during checkout	Valid email should be accepted	qa.test@example.com was accepted	Pass
+TC-014	Select Sign In during checkout	Customer should be redirected to login and returned to checkout after signing in	Redirected to login and returned to checkout successfully	Pass
+TC-015	Continue checkout as a guest	Guest should be able to continue without creating an account	Guest option returned customer to checkout	Pass
+TC-016	Continue guest checkout with valid email	Valid email should be accepted	Email was accepted and checkout continued	Pass
+TC-017	Continue guest checkout to delivery	Customer should be able to access delivery section	Delivery section was accessible	Pass
+TC-018	Leave optional delivery fields empty	Checkout should allow optional fields to remain empty	Checkout accepted empty postal code and phone fields	Pass
+TC-019	Proceed from delivery to payment	Customer should be able to proceed to payment after entering delivery details	Checkout allowed progression to payment	Pass
+TC-020	Enter invalid card details	Invalid payment details should be rejected	Validation messages were displayed	Pass
+TC-021	Attempt payment with Visa	Unsupported card should be rejected with a clear message	Message displayed: “This store doesn’t accept Visa. Use a different card to pay.”	Pass
+
+Additional QA Observations
+
+* The password field during account creation did not display a password visibility toggle.
+* The delivery form did not visibly mark required fields with asterisks.
+* The checkout displayed only a Credit Card payment section.
+* No accepted card logos or card-type information were displayed before entering card details.
+* Visa was rejected during payment validation.
+* The delivery form accepted the entered address, city and state. Address authenticity was not verified.
